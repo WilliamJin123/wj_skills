@@ -7,7 +7,6 @@ Agent skills for Claude Code, Codex, Cursor, and any agent that reads `SKILL.md`
 | `goldfish` | `review` | Fresh-context review of a design doc: critic and reader with no chat history, a zoom-out pass, claims checked against the code. Replaced `adversary` (2026-11-07; history in git) |
 | `tutor` | `init`, `write`, `ask` | Audience-aware tutorials and Q&A grounded in them |
 | `task-sprint` | `new`, `run` | Dated checklist files worked through in a loop |
-| `variations` | `variations` | N numbered creative options, then you pick or merge |
 | `humanizer` | `humanizer`, `structural` | Write or rewrite human-facing text in the writer's voice: words first, then structure. Folds in [NulightJens/humanizer-stack](https://github.com/NulightJens/humanizer-stack) |
 | `stagefilm` | `stagefilm` | Film the real app (XCUITest + simctl, or Storybook + Playwright), read every frame, fix motion to the stageshow rules. Uses stageshow's references, never its faux UI |
 | `jira` | `jira` | Jira work items through the official Atlassian CLI (`acli`): plain text, fewer tokens than an MCP server. Writes wait for approval |

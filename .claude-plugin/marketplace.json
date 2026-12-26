@@ -3,7 +3,7 @@
   "owner": {
     "name": "William Jin"
   },
-  "description": "William Jin's agent skills: fresh-context design review, tutorials, task sprints, variations, humanizer, ICM architect, Jira, handoff, UI design",
+  "description": "William Jin's agent skills: fresh-context design review, tutorials, task sprints, humanizer, ICM architect, Jira, handoff, UI design",
   "plugins": [
     {
       "name": "tutor",
@@ -19,11 +19,6 @@
       "name": "task-sprint",
       "source": "./task_sprint/",
       "description": "Sequential task execution from dated .task-sprint/ checklist files"
-    },
-    {
-      "name": "variations",
-      "source": "./variations/",
-      "description": "HITL batches of diverse numbered variations for copy, offers, UI flows, and other taste-heavy decisions (default 10)"
     },
     {
       "name": "humanizer",

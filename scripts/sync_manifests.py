@@ -66,12 +66,6 @@ CODEX_INTERFACE = {
         "capabilities": ["Interactive", "Write"],
         "defaultPrompt": ["Set up tutorials for this project.", "Write a tutorial on the auth flow."],
     },
-    "variations": {
-        "displayName": "Variations",
-        "category": "Productivity",
-        "capabilities": ["Interactive"],
-        "defaultPrompt": ["Give me 10 variations of this headline."],
-    },
     "icm-architect": {
         "displayName": "ICM Architect",
         "category": "Productivity",
